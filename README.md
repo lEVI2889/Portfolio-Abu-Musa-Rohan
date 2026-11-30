@@ -14,4 +14,4 @@ Personal engineering portfolio and CV showcase built with modern web standards, 
 ## License
 MIT
 
-<!-- streak-pulse: 2026-11-29 (run #20) -->
+<!-- streak-pulse: 2026-11-30 (run #21) -->
