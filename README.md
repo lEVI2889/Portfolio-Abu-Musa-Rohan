@@ -15,3 +15,4 @@ Personal engineering portfolio and CV showcase built with modern web standards, 
 MIT
 
 <!-- streak-pulse: 2026-12-14 (run #35) -->
+## streak update
